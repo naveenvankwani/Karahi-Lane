@@ -1,0 +1,47 @@
+AI PROMPTS DOCUMENTATION
+Lab 13, CSP-111 | Project: Karahi Lane (Restaurant Menu & Information Portal)
+AI tool used: Claude
+
+These are the content briefs behind the text on the website.
+
+------------------------------------------------------------
+PROMPT 1: BRAND IDENTITY
+Act as a branding expert. Suggest a name for a small, fictional family
+restaurant in Karachi that specialises in karahi and BBQ. Give one name, a
+one-line headline of under 10 words, and a colour palette with hex codes.
+The tone should be warm and simple. Avoid names of real restaurants.
+
+Used in site: Name "Karahi Lane"; headline "Karahi cooked to order, served in
+the pan"; colours #2b2320, #b3391f, #f4b942, #fbf6ec.
+
+------------------------------------------------------------
+PROMPT 2: SECTION HEADINGS AND BODY CONTENT
+Write text for a one-page website for "Karahi Lane", a family karahi and BBQ
+restaurant. I need a 2-sentence home introduction, a 2-sentence About section
+and headings for About, Dishes, Hours and Contact. Use simple English and do
+not claim awards, reviews or years of history.
+
+Used in site: Home, About, Dishes, Opening hours and Contact sections.
+
+------------------------------------------------------------
+PROMPT 3: PRODUCT DESCRIPTIONS
+Create a menu of 8 dishes for "Karahi Lane": 3 karahi, 3 BBQ and 2 naan or
+drinks. For each one give the name, a sample price in Pakistani rupees and a
+description of under 12 words that mentions the main ingredient or portion.
+
+Used in site: The 8 dish entries in the Dishes section.
+
+------------------------------------------------------------
+PROMPT 4: CONTACT INFORMATION
+Create placeholder contact details for a fictional restaurant in Karachi:
+address, phone, email and weekly opening hours. They must be clearly fake so
+that no real person or business is contacted.
+
+Used in site: Contact section and Opening hours table.
+
+------------------------------------------------------------
+WHAT MADE THE PROMPTS EFFECTIVE
+- Role: "Act as a branding expert" sets the point of view.
+- Context: restaurant type, city and page type are given.
+- Limits: word counts and number of items keep answers short.
+- Exclusions: no real names, no fake awards or reviews.

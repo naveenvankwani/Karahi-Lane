@@ -1,0 +1,155 @@
+/* ---------- Basic setup ---------- */
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+body {
+  margin: 0;
+  background-color: #fbf6ec;
+  color: #2b2320;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+h1, h2, .logo {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.15;
+}
+h1 { font-size: 46px; margin: 0 0 16px; }
+h2 { font-size: 32px; margin: 0 0 16px; }
+h3 { font-size: 19px; margin: 0; }
+img { max-width: 100%; height: auto; }
+
+/* ---------- Header and navigation ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 6%;
+  background-color: #2b2320;
+}
+.logo {
+  color: #f4b942;
+  font-size: 25px;
+  font-weight: bold;
+  text-decoration: none;
+}
+.site-nav a {
+  margin-left: 24px;
+  color: #fbf6ec;
+  text-decoration: none;
+}
+.site-nav a:hover { text-decoration: underline; }
+.menu-toggle {
+  display: none;
+  padding: 8px 16px;
+  border: 1px solid #f4b942;
+  border-radius: 6px;
+  background: none;
+  color: #f4b942;
+  font-size: 16px;
+}
+
+/* ---------- Sections ---------- */
+section {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 56px 24px;
+}
+section p { max-width: 65ch; }
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+.button {
+  display: inline-block;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  background-color: #b3391f;
+  color: #ffffff;
+  font-size: 17px;
+  text-decoration: none;
+  cursor: pointer;
+}
+.button:hover { background-color: #8f2c17; }
+
+/* ---------- Dishes ---------- */
+.filter {
+  margin: 0 8px 8px 0;
+  padding: 8px 18px;
+  border: 1px solid #2b2320;
+  border-radius: 6px;
+  background-color: transparent;
+  color: #2b2320;
+  font-size: 16px;
+  cursor: pointer;
+}
+.filter.active {
+  background-color: #2b2320;
+  color: #ffffff;
+}
+.dish-count { margin: 8px 0 16px; color: #6b5c50; }
+.dish-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 48px;
+}
+.dish {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  padding: 18px 0;
+  border-top: 1px solid #d9cdb8;
+}
+.dish p { grid-column: 1 / -1; margin: 4px 0 0; color: #6b5c50; }
+.price { color: #b3391f; font-weight: bold; }
+.hidden { display: none; }
+
+/* ---------- Contact form ---------- */
+.contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+}
+address { font-style: normal; }
+label { display: block; font-weight: bold; }
+input, textarea {
+  width: 100%;
+  margin-top: 4px;
+  padding: 10px;
+  border: 1px solid #8a7a6c;
+  border-radius: 6px;
+  background-color: #ffffff;
+  font: inherit;
+}
+input.invalid, textarea.invalid { border: 2px solid #b3391f; }
+.error { min-height: 24px; margin: 2px 0 8px; color: #b3391f; font-size: 15px; }
+.success { color: #2c6b3f; font-weight: bold; }
+
+/* ---------- Footer ---------- */
+footer {
+  padding: 20px 6%;
+  background-color: #2b2320;
+  color: #fbf6ec;
+  text-align: center;
+}
+
+/* ---------- Responsive: phones and small tablets ---------- */
+@media (max-width: 760px) {
+  h1 { font-size: 34px; }
+  .menu-toggle { display: block; }
+  .site-header { flex-wrap: wrap; }
+  .site-nav { display: none; width: 100%; padding-top: 10px; }
+  .site-nav.open { display: block; }
+  .site-nav a { display: block; margin: 0; padding: 10px 0; }
+  .hero, .dish-list, .contact { grid-template-columns: 1fr; }
+  section { padding: 40px 20px; }
+}

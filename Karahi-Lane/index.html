@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Karahi Lane: a family restaurant serving karahi, BBQ and fresh naan.">
+  <title>Karahi Lane | Restaurant Menu</title>
+
+  <!-- 1. EXTERNAL CSS: main styling -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- 2. INTERNAL CSS: styles used only on this page -->
+  <style>
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    .hours-table th,
+    .hours-table td {
+      padding: 12px 8px;
+      border-bottom: 1px solid #d9cdb8;
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="#home">Karahi Lane</a>
+    <button id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    <nav id="siteNav" class="site-nav" aria-label="Main">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#dishes">Dishes</a>
+      <a href="#hours">Hours</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- SECTION 1: Home -->
+    <section id="home" class="hero">
+      <div>
+        <h1>Karahi cooked to order, served in the pan</h1>
+        <p>Every karahi starts when you order it. Fresh tomatoes, green chillies and
+           ginger go into the pan, and it comes to your table still sizzling.</p>
+        <a class="button" href="#dishes">See the dishes</a>
+      </div>
+      <img src="assets/images/karahi.svg" alt="Illustration of a karahi topped with chillies and coriander" width="420" height="340">
+    </section>
+
+    <!-- SECTION 2: About -->
+    <section id="about">
+      <h2>A family kitchen</h2>
+      <p>Karahi Lane is a small family restaurant. We keep the menu short so that
+         everything on it is made fresh each day.</p>
+      <!-- 3. INLINE CSS: one single element styled directly -->
+      <p style="border-left: 4px solid #b3391f; padding-left: 16px; font-style: italic;">
+        Our masala is ground in our own kitchen every morning.
+      </p>
+    </section>
+
+    <!-- SECTION 3: Menu with JavaScript filter -->
+    <section id="dishes">
+      <h2>Dishes</h2>
+      <div class="filters" role="group" aria-label="Filter dishes">
+        <button class="filter active" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" data-filter="karahi" aria-pressed="false">Karahi</button>
+        <button class="filter" data-filter="bbq" aria-pressed="false">BBQ</button>
+        <button class="filter" data-filter="sides" aria-pressed="false">Naan &amp; drinks</button>
+      </div>
+      <p id="dishCount" class="dish-count" aria-live="polite">Showing 8 dishes</p>
+
+      <div class="dish-list">
+        <article class="dish" data-category="karahi">
+          <h3>Chicken Karahi</h3><span class="price">Rs. 1,450</span>
+          <p>Half kg chicken with tomatoes, ginger and green chillies.</p>
+        </article>
+        <article class="dish" data-category="karahi">
+          <h3>Mutton Karahi</h3><span class="price">Rs. 2,600</span>
+          <p>Half kg mutton, slow cooked and finished with black pepper.</p>
+        </article>
+        <article class="dish" data-category="karahi">
+          <h3>Paneer Karahi</h3><span class="price">Rs. 1,250</span>
+          <p>Soft paneer and capsicum in a thick tomato masala.</p>
+        </article>
+        <article class="dish" data-category="bbq">
+          <h3>Chicken Tikka</h3><span class="price">Rs. 550</span>
+          <p>One leg piece, marinated overnight and grilled over coal.</p>
+        </article>
+        <article class="dish" data-category="bbq">
+          <h3>Seekh Kebab</h3><span class="price">Rs. 700</span>
+          <p>Four beef kebabs with onion rings and mint chutney.</p>
+        </article>
+        <article class="dish" data-category="bbq">
+          <h3>Malai Boti</h3><span class="price">Rs. 750</span>
+          <p>Eight pieces of chicken in a mild cream marinade.</p>
+        </article>
+        <article class="dish" data-category="sides">
+          <h3>Garlic Naan</h3><span class="price">Rs. 120</span>
+          <p>Baked in the tandoor and brushed with garlic butter.</p>
+        </article>
+        <article class="dish" data-category="sides">
+          <h3>Sweet Lassi</h3><span class="price">Rs. 250</span>
+          <p>Chilled yoghurt drink with a pinch of cardamom.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 4: Opening hours -->
+    <section id="hours">
+      <h2>Opening hours</h2>
+      <table class="hours-table">
+        <thead><tr><th>Day</th><th>Open</th></tr></thead>
+        <tbody>
+          <tr><td>Monday to Thursday</td><td>1:00 PM to 11:00 PM</td></tr>
+          <tr><td>Friday</td><td>3:00 PM to 12:00 AM</td></tr>
+          <tr><td>Saturday and Sunday</td><td>1:00 PM to 1:00 AM</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- SECTION 5: Contact form with validation -->
+    <section id="contact" class="contact">
+      <div>
+        <h2>Contact us</h2>
+        <p>Ask about a booking, a large order or anything on the menu.</p>
+        <address>
+          12 Example Street, Karachi<br>
+          Phone: 021-0000-0000<br>
+          Email: hello@karahilane.example
+        </address>
+      </div>
+      <form id="contactForm" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" autocomplete="name" aria-describedby="nameError">
+        <p class="error" id="nameError"></p>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email" aria-describedby="emailError">
+        <p class="error" id="emailError"></p>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" aria-describedby="messageError"></textarea>
+        <p class="error" id="messageError"></p>
+
+        <button type="submit" class="button">Send message</button>
+        <p id="formSuccess" class="success" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Karahi Lane. A student project for CSP-111; the restaurant is not real.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
